@@ -1,0 +1,6 @@
+flask==2.2.2
+scikit-learn==1.2.2
+nltk==3.8.1
+emoji==1.7.0
+transformers==4.46.2
+pandas==2.2.2
